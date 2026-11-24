@@ -1,0 +1,1 @@
+var e=()=>`/pulse-prototype/`,t=()=>e().replace(/\/$/,``),n=()=>`${t()}/`,r=()=>t()||void 0,i=()=>{let e=t();return e?`${e}/login`:`/login`},a=()=>typeof window<`u`?`${window.location.origin}${i()}`:i();export{r as i,i as n,a as r,n as t};

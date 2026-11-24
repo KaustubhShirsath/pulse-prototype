@@ -1,0 +1,1 @@
+var e=`/route`,t=`pulse.returnToRoute`;function n(e){try{sessionStorage.setItem(t,e)}catch{}}function r(){try{sessionStorage.removeItem(t)}catch{}}function i(e){try{let n=sessionStorage.getItem(t);return sessionStorage.removeItem(t),n!==null&&n===e}catch{return!1}}export{n as i,r as n,i as r,e as t};
