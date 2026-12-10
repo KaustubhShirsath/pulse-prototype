@@ -1,0 +1,1 @@
+import{It as e}from"./ui-1ROmbm5I.js";import{o as t}from"./index-D3Sk8lbi.js";var n=e();function r({fixed:e,className:r,fluid:i,...a}){return(0,n.jsx)(`main`,{"data-layout":e?`fixed`:`auto`,className:t(`px-0 py-0`,`@7xl/content:w-full`,r),...a})}export{r as t};
