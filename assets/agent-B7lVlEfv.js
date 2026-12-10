@@ -1,0 +1,1 @@
+import{Dt as e,Et as t,Pt as n}from"./ui-BmXXVmcs.js";import{i as r}from"./team.helpers-BAjZ-CIZ.js";var i=n();function a(){let[n]=t();return(0,i.jsx)(e,{to:r(n.get(`email`)),replace:!0})}export{a as TeamAgentRedirect};
